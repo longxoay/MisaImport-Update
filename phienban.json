@@ -1,5 +1,5 @@
 {
-    "version":  "1.1.0",
+    "version":  "1.1.1",
     "notes":  [
                   "File xuất ghi đơn vị trên hóa đơn, không theo danh mục MISA nữa",
                   "Thêm Cập nhật tool trong Menu: tải bản mới bằng một nút, quay về bản trước nếu cần"
@@ -7,7 +7,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "15a1abef95a878428104774355a434e7e8d4718ad362c0533e30d2c46fd27937"
+                      "sha256":  "281981d38e624420d60b0113ad557f495ddef5cec375ecfc47e13e1f601377ad"
                   }
               ]
 }

@@ -1,13 +1,14 @@
 {
-    "version":  "1.1.1",
+    "version":  "1.2.0",
     "notes":  [
-                  "File xuất ghi đơn vị trên hóa đơn, không theo danh mục MISA nữa",
-                  "Thêm Cập nhật tool trong Menu: tải bản mới bằng một nút, quay về bản trước nếu cần"
+                  "Danh mục hàng nhớ đủ các đơn vị tính của mỗi mã",
+                  "Bấm ô ĐVT MISA để chọn đơn vị khi hóa đơn ghi đơn vị MISA không có, lần sau tự điền",
+                  "Số lượng và tiền giữ nguyên như hóa đơn, không quy đổi"
               ],
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "281981d38e624420d60b0113ad557f495ddef5cec375ecfc47e13e1f601377ad"
+                      "sha256":  "312058a5a5640038bb690eaf0f4f2bdcecaea054c13273692ebcdc72c5e44821"
                   }
               ]
 }

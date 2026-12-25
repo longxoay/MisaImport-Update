@@ -1,14 +1,14 @@
 {
-    "version":  "1.2.0",
+    "version":  "1.3.0",
     "notes":  [
-                  "Danh mục hàng nhớ đủ các đơn vị tính của mỗi mã",
-                  "Bấm ô ĐVT MISA để chọn đơn vị khi hóa đơn ghi đơn vị MISA không có, lần sau tự điền",
-                  "Số lượng và tiền giữ nguyên như hóa đơn, không quy đổi"
+                  "Trang lấy hóa đơn thuế có ô tìm: gõ số hóa đơn, người bán, MST hoặc số tiền",
+                  "Menu có Dò lại mã hàng và nhà cung cấp: cập nhật danh mục xong bấm để điền phần còn thiếu, giữ nguyên phần đã sửa",
+                  "Nạp danh mục không tự đổi hóa đơn nữa, tool hỏi trước khi dò lại"
               ],
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "312058a5a5640038bb690eaf0f4f2bdcecaea054c13273692ebcdc72c5e44821"
+                      "sha256":  "318705f1b8758efafb3a573652db060d5cebae0ac164ea7c6e24afafef27b3a9"
                   }
               ]
 }

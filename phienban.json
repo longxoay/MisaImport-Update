@@ -1,6 +1,7 @@
 {
-    "version":  "1.5.4",
+    "version":  "1.5.5",
     "notes":  [
+                  "Tạo hàng mới trên MISA: tool điền sẵn giá bán = đơn giá đã cộng thuế + 10%, luôn làm tròn lên hàng nghìn. Bạn sửa lại được trước khi Lưu",
                   "Mở phiếu nhập trên MISA để sửa ngay từ dòng hóa đơn: bấm Mở MISA ở hóa đơn đã xuất hoặc trong Lịch sử",
                   "Hóa đơn có chiết khấu thương mại trên cả hóa đơn: bấm Chia chiết khấu ở dòng hóa đơn, tool chia vào từng dòng hàng theo tỷ lệ thành tiền. Bấm Hoàn tác để bỏ",
                   "File PDF có sẵn chữ bên trong được đọc thẳng, không còn đọc nhầm số và nhanh hơn. PDF dạng ảnh vẫn nhận dạng như trước",
@@ -17,7 +18,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "5b49bf25832459cc998bfbbd777ea9308b2cf1337993fe6fe901006f667811ba"
+                      "sha256":  "878da1840f3056adcb6f1fd5476481a59212ae6ff47b5081bdb368fb1e402f31"
                   },
                   {
                       "name":  "MisaImport.deps.json",

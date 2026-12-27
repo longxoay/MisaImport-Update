@@ -1,6 +1,7 @@
 {
-    "version":  "1.5.5",
+    "version":  "1.5.6",
     "notes":  [
+                  "Tắt tool khi trên MISA còn phiếu, hàng hóa hoặc nhà cung cấp chưa lưu thì tool hỏi lại. Không có gì chưa lưu thì tắt luôn",
                   "Tạo hàng mới trên MISA: tool điền sẵn giá bán = đơn giá đã cộng thuế + 10%, luôn làm tròn lên hàng nghìn. Bạn sửa lại được trước khi Lưu",
                   "Mở phiếu nhập trên MISA để sửa ngay từ dòng hóa đơn: bấm Mở MISA ở hóa đơn đã xuất hoặc trong Lịch sử",
                   "Hóa đơn có chiết khấu thương mại trên cả hóa đơn: bấm Chia chiết khấu ở dòng hóa đơn, tool chia vào từng dòng hàng theo tỷ lệ thành tiền. Bấm Hoàn tác để bỏ",
@@ -18,7 +19,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "878da1840f3056adcb6f1fd5476481a59212ae6ff47b5081bdb368fb1e402f31"
+                      "sha256":  "617e5b49de9eac85f67b6a55f1fd1a58a03fd8cebfc434d46ef7951980fea9bc"
                   },
                   {
                       "name":  "MisaImport.deps.json",

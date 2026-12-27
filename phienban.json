@@ -1,14 +1,14 @@
 {
-    "version":  "1.3.4",
+    "version":  "1.3.5",
     "notes":  [
-                  "Bỏ nhiều hóa đơn: thêm tùy chọn xóa luôn khỏi bộ nhớ để làm lại từ đầu",
-                  "Trang lấy hóa đơn thuế: bấm cột Ngày để đổi thứ tự tăng hoặc giảm, mặc định tăng dần",
-                  "Trang chính hiện số chứng từ (Số CT) ở mọi hóa đơn, kể cả chưa xuất"
+                  "Mã con (theo vị, kích thước) có thêm các đơn vị của mã cha, vd Thùng chai 1L, để chọn ở cột ĐVT MISA",
+                  "Bảng chọn mã hàng hiện đủ các đơn vị của từng mã",
+                  "Bảng chọn mã hàng hiện mã cha in đậm, các mã con thụt vào bên dưới như trên MISA"
               ],
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "1b7b925752836e82100f31cdea9c8cefcee93b2edebf33eb2d94cbcb63837101"
+                      "sha256":  "300ba6e5d8e5849b110e89850fc56b31f66d81e80c058abdca76a1b8512e9ba0"
                   }
               ]
 }

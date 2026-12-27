@@ -1,18 +1,14 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.5.0",
     "notes":  [
-                  "Mở MISA eShop ngay trong tool (☰ Menu \u003e Mở MISA eShop), lưu tài khoản một lần rồi lần sau tự đăng nhập",
-                  "Lấy danh mục hàng từ MISA: tool chạy ẩn, tự xuất trên MISA rồi nạp vào, không cần tải file bằng tay",
-                  "Xuất xong mở thẳng trang Nhập kho, khi MISA hỏi file thì tool chọn sẵn file vừa xuất",
-                  "Đơn vị MISA khác đơn vị trên hóa đơn thì ô có màu cam để dễ kiểm tra",
-                  "Tạo hàng mới, thêm đơn vị, thêm thuộc tính trên MISA ngay từ dòng hóa đơn: tool mở form và điền sẵn, bạn kiểm rồi tự lưu",
-                  "Thêm ảnh cho hàng hóa trong cửa sổ MISA: bấm ô ảnh là tool mở trang tìm ảnh theo tên hàng, tự thu nhỏ và đưa vào form",
-                  "Lấy danh mục nhà cung cấp từ MISA trong Menu, và tạo nhà cung cấp mới trên MISA ngay từ hóa đơn: tool điền sẵn, bạn kiểm rồi tự lưu"
+                  "Bổ sung hóa đơn vào phiếu nhập kho MISA (trong Menu): tool tìm phiếu chưa có số hóa đơn, mở từng phiếu, điền ký hiệu, số, ngày hóa đơn và đính kèm PDF",
+                  "Bạn kiểm rồi tự bấm Lưu, tool tự mở phiếu kế tiếp. Có nút bỏ qua phiếu và dừng, lần sau chạy lại thì làm tiếp phần còn thiếu",
+                  "Bổ sung riêng một hóa đơn: chuột phải vào hóa đơn, chọn Bổ sung vào phiếu nhập kho MISA"
               ],
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "20a3ced2c65644965497963659fddf738ecfaf0c4e22509442881de2076ec331"
+                      "sha256":  "7e8b699963c3ae73a268dc981485e3da4747afb5b3ec2f56150fcbb06e02bc0c"
                   },
                   {
                       "name":  "MisaImport.deps.json",

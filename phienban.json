@@ -1,6 +1,9 @@
 {
-    "version":  "1.5.1",
+    "version":  "1.5.2",
     "notes":  [
+                  "Sửa lỗi bổ sung hóa đơn: tool đợi MISA lưu xong hẳn rồi mới mở phiếu kế tiếp, không còn hỏi Rời khỏi trang web",
+                  "Mở thêm tab MISA để tra cứu trong lúc tab chính đang làm dở: bấm + Mở tab MISA, dùng chung đăng nhập",
+                  "Các tab có màu riêng. Tab MISA gom nút cùng loại: Tài khoản, Mở trang, Lấy danh mục, và có thêm nút Bổ sung hóa đơn",
                   "Bổ sung hóa đơn vào phiếu nhập kho MISA (trong Menu), làm theo từng tháng: chọn tháng, tool tìm phiếu chưa có số hóa đơn, mở từng phiếu, điền ký hiệu, số, ngày hóa đơn và đính kèm PDF",
                   "Bạn kiểm rồi tự bấm Lưu, tool tự mở phiếu kế tiếp. Có nút bỏ qua phiếu và dừng, lần sau chạy lại thì làm tiếp phần còn thiếu",
                   "MISA eShop nằm ở tab riêng cạnh tab Hóa đơn, bấm qua lại thì trang đang mở dở vẫn giữ nguyên",
@@ -9,7 +12,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "bda52027cc5ca0b2e547354cadbf1a29a4255f3d7606873477788bb2731b8832"
+                      "sha256":  "15d2a64272a65a6e95ceb9287e41195f9f9dd0f0627e51207080a3f9fc8ed5ce"
                   },
                   {
                       "name":  "MisaImport.deps.json",

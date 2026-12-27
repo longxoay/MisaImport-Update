@@ -1,14 +1,15 @@
 {
-    "version":  "1.5.0",
+    "version":  "1.5.1",
     "notes":  [
-                  "Bổ sung hóa đơn vào phiếu nhập kho MISA (trong Menu): tool tìm phiếu chưa có số hóa đơn, mở từng phiếu, điền ký hiệu, số, ngày hóa đơn và đính kèm PDF",
+                  "Bổ sung hóa đơn vào phiếu nhập kho MISA (trong Menu), làm theo từng tháng: chọn tháng, tool tìm phiếu chưa có số hóa đơn, mở từng phiếu, điền ký hiệu, số, ngày hóa đơn và đính kèm PDF",
                   "Bạn kiểm rồi tự bấm Lưu, tool tự mở phiếu kế tiếp. Có nút bỏ qua phiếu và dừng, lần sau chạy lại thì làm tiếp phần còn thiếu",
+                  "MISA eShop nằm ở tab riêng cạnh tab Hóa đơn, bấm qua lại thì trang đang mở dở vẫn giữ nguyên",
                   "Bổ sung riêng một hóa đơn: chuột phải vào hóa đơn, chọn Bổ sung vào phiếu nhập kho MISA"
               ],
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "7e8b699963c3ae73a268dc981485e3da4747afb5b3ec2f56150fcbb06e02bc0c"
+                      "sha256":  "bda52027cc5ca0b2e547354cadbf1a29a4255f3d7606873477788bb2731b8832"
                   },
                   {
                       "name":  "MisaImport.deps.json",

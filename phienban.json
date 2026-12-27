@@ -1,6 +1,10 @@
 {
-    "version":  "1.5.2",
+    "version":  "1.5.3",
     "notes":  [
+                  "Hóa đơn có chiết khấu thương mại trên cả hóa đơn: bấm Chia chiết khấu ở dòng hóa đơn, tool chia vào từng dòng hàng theo tỷ lệ thành tiền. Bấm Hoàn tác để bỏ",
+                  "File PDF có sẵn chữ bên trong được đọc thẳng, không còn đọc nhầm số và nhanh hơn. PDF dạng ảnh vẫn nhận dạng như trước",
+                  "Bổ sung hóa đơn: dòng thông báo hiện thêm tiền thuế và chiết khấu để so với phiếu",
+                  "Đóng tab MISA phụ bằng dấu x ngay trên tab",
                   "Sửa lỗi bổ sung hóa đơn: tool đợi MISA lưu xong hẳn rồi mới mở phiếu kế tiếp, không còn hỏi Rời khỏi trang web",
                   "Mở thêm tab MISA để tra cứu trong lúc tab chính đang làm dở: bấm + Mở tab MISA, dùng chung đăng nhập",
                   "Các tab có màu riêng. Tab MISA gom nút cùng loại: Tài khoản, Mở trang, Lấy danh mục, và có thêm nút Bổ sung hóa đơn",
@@ -12,7 +16,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "15d2a64272a65a6e95ceb9287e41195f9f9dd0f0627e51207080a3f9fc8ed5ce"
+                      "sha256":  "fadd7b629eef8bd6b4805f5aa6c067ff955ecf7b4362c23cea317434cdbf1d5b"
                   },
                   {
                       "name":  "MisaImport.deps.json",

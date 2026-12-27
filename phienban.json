@@ -1,6 +1,7 @@
 {
-    "version":  "1.5.3",
+    "version":  "1.5.4",
     "notes":  [
+                  "Mở phiếu nhập trên MISA để sửa ngay từ dòng hóa đơn: bấm Mở MISA ở hóa đơn đã xuất hoặc trong Lịch sử",
                   "Hóa đơn có chiết khấu thương mại trên cả hóa đơn: bấm Chia chiết khấu ở dòng hóa đơn, tool chia vào từng dòng hàng theo tỷ lệ thành tiền. Bấm Hoàn tác để bỏ",
                   "File PDF có sẵn chữ bên trong được đọc thẳng, không còn đọc nhầm số và nhanh hơn. PDF dạng ảnh vẫn nhận dạng như trước",
                   "Bổ sung hóa đơn: dòng thông báo hiện thêm tiền thuế và chiết khấu để so với phiếu",
@@ -16,7 +17,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "fadd7b629eef8bd6b4805f5aa6c067ff955ecf7b4362c23cea317434cdbf1d5b"
+                      "sha256":  "5b49bf25832459cc998bfbbd777ea9308b2cf1337993fe6fe901006f667811ba"
                   },
                   {
                       "name":  "MisaImport.deps.json",

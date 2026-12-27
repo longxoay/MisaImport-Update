@@ -1,14 +1,34 @@
 {
-    "version":  "1.3.5",
+    "version":  "1.4.0",
     "notes":  [
-                  "Mã con (theo vị, kích thước) có thêm các đơn vị của mã cha, vd Thùng chai 1L, để chọn ở cột ĐVT MISA",
-                  "Bảng chọn mã hàng hiện đủ các đơn vị của từng mã",
-                  "Bảng chọn mã hàng hiện mã cha in đậm, các mã con thụt vào bên dưới như trên MISA"
+                  "Mở MISA eShop ngay trong tool (☰ Menu \u003e Mở MISA eShop), lưu tài khoản một lần rồi lần sau tự đăng nhập",
+                  "Lấy danh mục hàng từ MISA: tool chạy ẩn, tự xuất trên MISA rồi nạp vào, không cần tải file bằng tay",
+                  "Xuất xong mở thẳng trang Nhập kho, khi MISA hỏi file thì tool chọn sẵn file vừa xuất",
+                  "Đơn vị MISA khác đơn vị trên hóa đơn thì ô có màu cam để dễ kiểm tra",
+                  "Tạo hàng mới, thêm đơn vị, thêm thuộc tính trên MISA ngay từ dòng hóa đơn: tool mở form và điền sẵn, bạn kiểm rồi tự lưu",
+                  "Thêm ảnh cho hàng hóa trong cửa sổ MISA: bấm ô ảnh là tool mở trang tìm ảnh theo tên hàng, tự thu nhỏ và đưa vào form",
+                  "Lấy danh mục nhà cung cấp từ MISA trong Menu, và tạo nhà cung cấp mới trên MISA ngay từ hóa đơn: tool điền sẵn, bạn kiểm rồi tự lưu"
               ],
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "300ba6e5d8e5849b110e89850fc56b31f66d81e80c058abdca76a1b8512e9ba0"
+                      "sha256":  "20a3ced2c65644965497963659fddf738ecfaf0c4e22509442881de2076ec331"
+                  },
+                  {
+                      "name":  "MisaImport.deps.json",
+                      "sha256":  "6e71e4ef6565346ba7c1f8658253efd698da11b75c5381429293739dfe827cdc"
+                  },
+                  {
+                      "name":  "Microsoft.Web.WebView2.Core.dll",
+                      "sha256":  "e0d7ce1a7cd11f5ba3ca15986eef8fee405b40b72aa69d0fa98030baa910b9e7"
+                  },
+                  {
+                      "name":  "Microsoft.Web.WebView2.WinForms.dll",
+                      "sha256":  "751695c0ecd34f07383f2f62d02a0b0c12f907cdbd206df545a8944c31caba59"
+                  },
+                  {
+                      "name":  "WebView2Loader.dll",
+                      "sha256":  "aab9cedc175f7c4173a864e4d8b5708ccde7a2bd5fd07ea7365e85944e6aaff3"
                   }
               ]
 }

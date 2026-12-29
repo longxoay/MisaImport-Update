@@ -1,6 +1,8 @@
 {
-    "version":  "1.5.6",
+    "version":  "1.5.7",
     "notes":  [
+                  "Dòng hóa đơn chưa xuất được có thêm hàng thứ hai ghi đủ lý do, lỗi tiền đứng trước và ghi rõ lệch bao nhiêu",
+                  "Chiết khấu ở các dòng cộng lại thiếu vài đồng so với tổng chiết khấu: bấm Chia chiết khấu, tool trừ nốt phần thiếu. Bấm Hoàn tác để bỏ",
                   "Tắt tool khi trên MISA còn phiếu, hàng hóa hoặc nhà cung cấp chưa lưu thì tool hỏi lại. Không có gì chưa lưu thì tắt luôn",
                   "Tạo hàng mới trên MISA: tool điền sẵn giá bán = đơn giá đã cộng thuế + 10%, luôn làm tròn lên hàng nghìn. Bạn sửa lại được trước khi Lưu",
                   "Mở phiếu nhập trên MISA để sửa ngay từ dòng hóa đơn: bấm Mở MISA ở hóa đơn đã xuất hoặc trong Lịch sử",
@@ -19,7 +21,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "617e5b49de9eac85f67b6a55f1fd1a58a03fd8cebfc434d46ef7951980fea9bc"
+                      "sha256":  "9ed9993b655dde2326161eb80dd14afee375fa1ce243ece199bc7649f32fc90d"
                   },
                   {
                       "name":  "MisaImport.deps.json",

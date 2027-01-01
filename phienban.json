@@ -1,6 +1,9 @@
 {
-    "version":  "1.6.2",
+    "version":  "1.6.3",
     "notes":  [
+                  "Ghép đơn: đổi món giữa các đơn, một món không nằm trong quá 3 đơn một ngày; từ 12h trưa ưu tiên thuốc lá, bia, nước giải khát",
+                  "Tự lưu nháp: mỗi lượt tự kiểm tra các đơn đã thanh toán hay chưa",
+                  "Kiểm tra đơn: lấy được mã đơn cho đơn đã thanh toán; có đơn không thấy thì đọc lại thêm một lần",
                   "Kiểm tra đơn: đơn lúc lưu MISA không trả lời được nhận lại mã đơn theo đúng số tiền và số lượng",
                   "Báo đơn mới: ô tên kênh ntfy nhập được, cài lại tool hoặc dùng thêm máy thì dán tên kênh cũ vào, điện thoại khỏi phải đổi",
                   "Tab mới Đơn từ email: đăng nhập Gmail, tool đọc email báo tiền vào của ngân hàng và ghép sẵn hàng cho khớp số tiền",
@@ -29,7 +32,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "d2045097d8bc73fe9dc588cdc2cea0f3c7b8ff0b3fe88deeb215cbd3f7e5087c"
+                      "sha256":  "6f1095f2adfdc9349ea88c297f40f536d2b00f8b405f468a641b869132d08a46"
                   },
                   {
                       "name":  "MisaImport.deps.json",

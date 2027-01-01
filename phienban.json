@@ -1,6 +1,7 @@
 {
-    "version":  "1.6.1",
+    "version":  "1.6.2",
     "notes":  [
+                  "Kiểm tra đơn: đơn lúc lưu MISA không trả lời được nhận lại mã đơn theo đúng số tiền và số lượng",
                   "Báo đơn mới: ô tên kênh ntfy nhập được, cài lại tool hoặc dùng thêm máy thì dán tên kênh cũ vào, điện thoại khỏi phải đổi",
                   "Tab mới Đơn từ email: đăng nhập Gmail, tool đọc email báo tiền vào của ngân hàng và ghép sẵn hàng cho khớp số tiền",
                   "Lưu nháp đơn bán trên MISA từ từng giao dịch hoặc nhiều giao dịch một lúc, hình thức chuyển khoản. Tool không thanh toán, không phát hành hóa đơn, không in phiếu",
@@ -28,7 +29,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "b22aa5cc1edb8af7d91b22d5342a4127810d97538fc257014da279ef79149236"
+                      "sha256":  "d2045097d8bc73fe9dc588cdc2cea0f3c7b8ff0b3fe88deeb215cbd3f7e5087c"
                   },
                   {
                       "name":  "MisaImport.deps.json",

@@ -1,6 +1,7 @@
 {
-    "version":  "1.6.3",
+    "version":  "1.6.4",
     "notes":  [
+                  "Nút Xem trên MISA: tự tìm và mở đơn, đơn đã thanh toán xem được đủ món; cột Mã đơn hiện mã ĐH của đơn đã thanh toán",
                   "Ghép đơn: đổi món giữa các đơn, một món không nằm trong quá 3 đơn một ngày; từ 12h trưa ưu tiên thuốc lá, bia, nước giải khát",
                   "Tự lưu nháp: mỗi lượt tự kiểm tra các đơn đã thanh toán hay chưa",
                   "Kiểm tra đơn: lấy được mã đơn cho đơn đã thanh toán; có đơn không thấy thì đọc lại thêm một lần",
@@ -32,7 +33,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "6f1095f2adfdc9349ea88c297f40f536d2b00f8b405f468a641b869132d08a46"
+                      "sha256":  "77a1f0c7557f758b52ffa2c966bf8686b5f00f3ac45fdcf8e9c66800d9f11e54"
                   },
                   {
                       "name":  "MisaImport.deps.json",

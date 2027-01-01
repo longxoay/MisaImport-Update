@@ -1,6 +1,12 @@
 {
-    "version":  "1.5.7",
+    "version":  "1.6.0",
     "notes":  [
+                  "Tab mới Đơn từ email: đăng nhập Gmail, tool đọc email báo tiền vào của ngân hàng và ghép sẵn hàng cho khớp số tiền",
+                  "Lưu nháp đơn bán trên MISA từ từng giao dịch hoặc nhiều giao dịch một lúc, hình thức chuyển khoản. Tool không thanh toán, không phát hành hóa đơn, không in phiếu",
+                  "Tự lưu nháp theo chu kỳ 5, 10 hoặc 30 phút; bấm X thì tool xuống góc đồng hồ và chạy tiếp",
+                  "Xóa đơn nháp, đặt lại Chưa lưu, đánh dấu Không bán ngay trên danh sách",
+                  "Báo đơn nháp mới về điện thoại qua app ntfy hoặc email (nút Cài đặt)",
+                  "Lấy tồn kho từ MISA để ghép đơn không bị âm kho",
                   "Dòng hóa đơn chưa xuất được có thêm hàng thứ hai ghi đủ lý do, lỗi tiền đứng trước và ghi rõ lệch bao nhiêu",
                   "Chiết khấu ở các dòng cộng lại thiếu vài đồng so với tổng chiết khấu: bấm Chia chiết khấu, tool trừ nốt phần thiếu. Bấm Hoàn tác để bỏ",
                   "Tắt tool khi trên MISA còn phiếu, hàng hóa hoặc nhà cung cấp chưa lưu thì tool hỏi lại. Không có gì chưa lưu thì tắt luôn",
@@ -21,11 +27,11 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "9ed9993b655dde2326161eb80dd14afee375fa1ce243ece199bc7649f32fc90d"
+                      "sha256":  "eebb8cd3ec26e3c07cce36e795bf2aa5f446b590df95274eaa227aca9c9a4ec5"
                   },
                   {
                       "name":  "MisaImport.deps.json",
-                      "sha256":  "6e71e4ef6565346ba7c1f8658253efd698da11b75c5381429293739dfe827cdc"
+                      "sha256":  "3aeec2bc369a1227a6e9b83ccf09ae4270a1d5d51d5bc8747f77cd75c8353176"
                   },
                   {
                       "name":  "Microsoft.Web.WebView2.Core.dll",
@@ -38,6 +44,18 @@
                   {
                       "name":  "WebView2Loader.dll",
                       "sha256":  "aab9cedc175f7c4173a864e4d8b5708ccde7a2bd5fd07ea7365e85944e6aaff3"
+                  },
+                  {
+                      "name":  "MailKit.dll",
+                      "sha256":  "a36081291ae545cf9eab6b1b2e7932cf6b899959045430617746bedb04223c13"
+                  },
+                  {
+                      "name":  "MimeKit.Core.dll",
+                      "sha256":  "f89b85ef0e99e06622f7c9c4bd9f6c734f5eb9cafd77810ca72b11a7cb802755"
+                  },
+                  {
+                      "name":  "System.Formats.Asn1.dll",
+                      "sha256":  "5ca7828be10b9c76a4df9f59879c01c97c18530e5d28375a1ea6e131d840635e"
                   }
               ]
 }

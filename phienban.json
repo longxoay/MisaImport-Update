@@ -1,6 +1,8 @@
 {
-    "version":  "1.6.4",
+    "version":  "1.6.5",
     "notes":  [
+                  "Cài đặt có ô Mở cùng Windows: mở máy là tool tự chạy, đang tự lưu nháp thì nằm dưới khay",
+                  "Sửa lỗi tool đã xuống khay mà tự bật lại khi đổi cửa sổ",
                   "Nút Xem trên MISA: tự tìm và mở đơn, đơn đã thanh toán xem được đủ món; cột Mã đơn hiện mã ĐH của đơn đã thanh toán",
                   "Ghép đơn: đổi món giữa các đơn, một món không nằm trong quá 3 đơn một ngày; từ 12h trưa ưu tiên thuốc lá, bia, nước giải khát",
                   "Tự lưu nháp: mỗi lượt tự kiểm tra các đơn đã thanh toán hay chưa",
@@ -33,7 +35,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "77a1f0c7557f758b52ffa2c966bf8686b5f00f3ac45fdcf8e9c66800d9f11e54"
+                      "sha256":  "094a03e2d5a2839107b52e6ffab4613fb75b20652ebe329ee9af9a35afe7af36"
                   },
                   {
                       "name":  "MisaImport.deps.json",

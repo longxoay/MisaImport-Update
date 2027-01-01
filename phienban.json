@@ -1,6 +1,7 @@
 {
-    "version":  "1.6.0",
+    "version":  "1.6.1",
     "notes":  [
+                  "Báo đơn mới: ô tên kênh ntfy nhập được, cài lại tool hoặc dùng thêm máy thì dán tên kênh cũ vào, điện thoại khỏi phải đổi",
                   "Tab mới Đơn từ email: đăng nhập Gmail, tool đọc email báo tiền vào của ngân hàng và ghép sẵn hàng cho khớp số tiền",
                   "Lưu nháp đơn bán trên MISA từ từng giao dịch hoặc nhiều giao dịch một lúc, hình thức chuyển khoản. Tool không thanh toán, không phát hành hóa đơn, không in phiếu",
                   "Tự lưu nháp theo chu kỳ 5, 10 hoặc 30 phút; bấm X thì tool xuống góc đồng hồ và chạy tiếp",
@@ -27,7 +28,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "eebb8cd3ec26e3c07cce36e795bf2aa5f446b590df95274eaa227aca9c9a4ec5"
+                      "sha256":  "b22aa5cc1edb8af7d91b22d5342a4127810d97538fc257014da279ef79149236"
                   },
                   {
                       "name":  "MisaImport.deps.json",

@@ -1,6 +1,7 @@
 {
-    "version":  "1.6.6",
+    "version":  "1.6.7",
     "notes":  [
+                  "Hóa đơn cất riêng mở ở Menu, trong cửa sổ giống lịch sử MISA",
                   "Hóa đơn chưa muốn xuất: bấm Cất riêng, xem lại ở ô lọc",
                   "Tự lưu nháp: một đơn chưa rõ thì vẫn chạy tiếp; giao dịch từ 22:30 không tự lưu",
                   "Qua ngày mới, ô ngày tự chuyển sang hôm nay; thông báo được ghi ở DuLieu\\NhatKy.txt",
@@ -38,7 +39,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "73b2ad1590c06b3283f4ccd6458bc46f86f62f68c68833b0783c2323f0aa5d89"
+                      "sha256":  "db067e61509c569fe6dcc48513040051cb762fcaa80049ed59418b7781a42e59"
                   },
                   {
                       "name":  "MisaImport.deps.json",

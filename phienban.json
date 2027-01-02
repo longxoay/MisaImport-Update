@@ -1,6 +1,9 @@
 {
-    "version":  "1.6.5",
+    "version":  "1.6.6",
     "notes":  [
+                  "Hóa đơn chưa muốn xuất: bấm Cất riêng, xem lại ở ô lọc",
+                  "Tự lưu nháp: một đơn chưa rõ thì vẫn chạy tiếp; giao dịch từ 22:30 không tự lưu",
+                  "Qua ngày mới, ô ngày tự chuyển sang hôm nay; thông báo được ghi ở DuLieu\\NhatKy.txt",
                   "Cài đặt có ô Mở cùng Windows: mở máy là tool tự chạy, đang tự lưu nháp thì nằm dưới khay",
                   "Sửa lỗi tool đã xuống khay mà tự bật lại khi đổi cửa sổ",
                   "Nút Xem trên MISA: tự tìm và mở đơn, đơn đã thanh toán xem được đủ món; cột Mã đơn hiện mã ĐH của đơn đã thanh toán",
@@ -35,7 +38,7 @@
     "files":  [
                   {
                       "name":  "MisaImport.dll",
-                      "sha256":  "094a03e2d5a2839107b52e6ffab4613fb75b20652ebe329ee9af9a35afe7af36"
+                      "sha256":  "73b2ad1590c06b3283f4ccd6458bc46f86f62f68c68833b0783c2323f0aa5d89"
                   },
                   {
                       "name":  "MisaImport.deps.json",
